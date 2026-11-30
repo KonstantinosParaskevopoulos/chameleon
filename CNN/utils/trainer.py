@@ -48,7 +48,7 @@ def build_trainer(exp_dir, exp_config, neptune_logger, gpu):
     # --------------------
     
     csv_logger = CSVLogger(  # To be used for experiment logging instead of Neptune AI Logger
-        save_dir="/local/scratch/paraskevopoulosk/Datasets/BASE/CHAM_OUT/logs",
+        save_dir="/home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/logs",
         name="chameleon"
     )
     # Build Trainer

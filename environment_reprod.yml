@@ -345,4 +345,4 @@ dependencies:
       - picosdk==1.1
       - torch==2.3.0
       - triton==2.3.0
-prefix: /local/scratch/paraskevopoulosk/chameleon
+prefix: /home/paraskevopoulosk/chameleon

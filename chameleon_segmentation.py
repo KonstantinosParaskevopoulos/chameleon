@@ -14,8 +14,8 @@ from inference_pipeline.heuristic import removeFalseNegatives, removeFalsePositi
 ##################################################
 print("Start: CNN dataset creation")
 countermeasure="base"
-chameleon_path = f"/local/scratch/paraskevopoulosk/Datasets/{countermeasure.upper()}/"
-dataset_out_path = f"/local/scratch/paraskevopoulosk/Datasets/{countermeasure.upper()}/CHAM_OUT/"
+chameleon_path = f"/home/paraskevopoulosk/Datasets/{countermeasure.upper()}/"
+dataset_out_path = f"/home/paraskevopoulosk/Datasets/{countermeasure.upper()}/CHAM_OUT/"
 
 # exp_name = f"{exp_name}_{countermeasure}"
 # exp_dir = os.path.join(exp_config['log_dir'], exp_name)
@@ -34,8 +34,8 @@ train(config_folder, countermeasure)
 ##################################################
 print("Start: Sliding Window Classification")
 SID = ""
-chameleon_file = "/local/scratch/paraskevopoulosk/Datasets/BASE/chameleon_base_chunk_1.h5"
-output_file = "/local/scratch/paraskevopoulosk/Datasets/BASE/CHAM_OUT/output_file.npy"
+chameleon_file = "/home/paraskevopoulosk/Datasets/BASE/chameleon_base_chunk_1.h5"
+output_file = "/home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/output_file.npy"
 
 #def getModule(
 #     checkpoint_dir: str,

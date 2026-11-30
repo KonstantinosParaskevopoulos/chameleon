@@ -1,7 +1,7 @@
 datamodule:
   name: CpClassifierDataModule
   config:
-    dataset_dir: </path/to/chameleon/rd/dataset>
+    dataset_dir:  /home/paraskevopoulosk/Datasets/RD/CHAM_IN
     batch_size: 128
     num_workers: 8
     labels:

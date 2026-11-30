@@ -4,7 +4,7 @@ from tqdm import tqdm
 from pathlib import Path
 
 countermeasure = "rd"
-DATASET_DIR = f"/local/scratch/paraskevopoulosk/Datasets/{countermeasure.upper()}/"
+DATASET_DIR = f"/home/paraskevopoulosk/Datasets/{countermeasure.upper()}/"
 CHAMELEON_FILE=f"{DATASET_DIR}chameleon_{countermeasure}_chunk_1_original.h5"
 OUTPUT_FILE=f"{DATASET_DIR}/CHAM_IN/chameleon_{countermeasure}_chunk_1.h5"
 

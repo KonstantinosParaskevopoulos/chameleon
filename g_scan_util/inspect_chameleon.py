@@ -4,7 +4,7 @@ import numpy as np
 
 countermeasure="rd"
 
-dataset_path = f"/local/scratch/paraskevopoulosk/Datasets/{countermeasure.upper()}/CHAM_IN/chameleon_{countermeasure}_chunk_1.h5"
+dataset_path = f"/home/paraskevopoulosk/Datasets/{countermeasure.upper()}/CHAM_IN/chameleon_{countermeasure}_chunk_1.h5"
 
 with h5py.File(dataset_path, "r") as hf:
 

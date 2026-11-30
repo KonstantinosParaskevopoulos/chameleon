@@ -3,7 +3,7 @@ import numpy as np
 
 
 countermeasure = "base"
-DATASET_DIR = f"/local/scratch/paraskevopoulosk/Datasets/{countermeasure.upper()}/"
+DATASET_DIR = f"/home/paraskevopoulosk/Datasets/{countermeasure.upper()}/"
 CHAMELEON_FILE=f"{DATASET_DIR}chameleon_{countermeasure}_chunk_1.h5"
 OUTPUT_FILE=f"{DATASET_DIR}chameleon_{countermeasure}_chunk_1_transformed.h5"
 # with h5py.File(CHAMELEON_FILE, "r") as f:

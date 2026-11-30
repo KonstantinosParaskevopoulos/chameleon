@@ -14,8 +14,8 @@ from inference_pipeline.heuristic import removeFalseNegatives, removeFalsePositi
 ##################################################
 print("Start: CNN dataset creation")
 countermeasure="rd"
-chameleon_path = f"/local/scratch/paraskevopoulosk/Datasets/{countermeasure.upper()}/CHAM_IN/"
-dataset_out_path = f"/local/scratch/paraskevopoulosk/Datasets/{countermeasure.upper()}/CHAM_OUT_2/"
+chameleon_path = f"/home/paraskevopoulosk/Datasets/{countermeasure.upper()}/CHAM_IN/"
+dataset_out_path = f"/home/paraskevopoulosk/Datasets/{countermeasure.upper()}/CHAM_OUT_2/"
 
 win_sizes_per_counter = {
     "base"  : 10_000,

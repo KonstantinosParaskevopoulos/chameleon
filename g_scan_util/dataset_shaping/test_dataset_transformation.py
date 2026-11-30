@@ -99,7 +99,7 @@ if __name__ == "__main__":
         "-i", "--input",
         type=str,
         default=(
-            "/local/scratch/paraskevopoulosk/Datasets/BASE/CHAM_IN/"
+            "/home/paraskevopoulosk/Datasets/BASE/CHAM_IN/"
             "chameleon_base_chunk_1.h5"
         ),
         help="Input transformed HDF5 dataset."
@@ -109,7 +109,7 @@ if __name__ == "__main__":
         "-o", "--output",
         type=str,
         default=(
-            "/local/scratch/paraskevopoulosk/Datasets/BASE/"
+            "/home/paraskevopoulosk/Datasets/BASE/"
             "chameleon_base_chunk_1_test.h5"
         ),
         help="Output test HDF5 dataset."

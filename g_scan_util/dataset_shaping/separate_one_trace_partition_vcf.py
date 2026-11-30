@@ -32,8 +32,8 @@ ID_F            = "--ID"
 
 #  --trace_samples 383144 --input_h5 /home/konstantinos/Documents/GitHub/Genome-Scanning/Datasets/BASE/chameleon_base_chunk_1.h5
 
-DATASET_PARENT_FOLDER = f"/local/scratch/paraskevopoulosk/Datasets" # PATH TO DATASETS
-OUTPUT_FOLDER = f"/local/scratch/paraskevopoulosk/Datasets" # PATH TO OUTPUT
+DATASET_PARENT_FOLDER = f"/home/paraskevopoulosk/Datasets" # PATH TO DATASETS
+OUTPUT_FOLDER = f"/home/paraskevopoulosk/Datasets" # PATH TO OUTPUT
 
 TRACE_LENGTH = 134_217_550 # Same for all traces
 

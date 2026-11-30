@@ -3,8 +3,8 @@ import re
 
 COUNTERMEASURE="BASE"
 
-directory = f"/local/scratch/paraskevopoulosk/Datasets/{COUNTERMEASURE}/train_{COUNTERMEASURE}"
-#directory = "/local/scratch/paraskevopoulosk/Datasets"
+directory = f"/home/paraskevopoulosk/Datasets/{COUNTERMEASURE}/train_{COUNTERMEASURE}"
+#directory = "/home/paraskevopoulosk/Datasets"
 out_file = f"THR_ANALYSIS_cpl_{COUNTERMEASURE}.vcf"
 
 # Match TARGET_1..., TARGET_2..., etc.

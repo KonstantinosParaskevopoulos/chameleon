@@ -62,4 +62,4 @@
 python -m main --vcf_samples 50 --name --metadata --save_folder /home/konstantinos/Documents/GitHub/Genome-Scanning/Datasets --start_sample 3356315 --trace_samples 383144 --input_h5 /home/konstantinos/Documents/GitHub/Genome-Scanning/Datasets/BASE/chameleon_base_chunk_1.h5
 python -m single_vcf --vcf_samples 100 --prefix AES_100 --metadata --save_folder /home/konstantinos/Documents/GitHub/Genome-Scanning/Datasets --start_sample 0 --trace_samples 16564324 --input_h5 /home/konstantinos/Documents/GitHub/Genome-Scanning/Datasets/BASE/chameleon_base_chunk_1.h5
 
-python -m single_vcf --debug --vcf_samples 100 --prefix AES_100 --metadata --save_folder /local/scratch/paraskevopoulosk/Datasets/ --start_sample 0 --trace_samples 0 --input_h5 /local/scratch/paraskevopoulosk/Datasets/RD/chameleon_rd_chunk_1.h5 --ID 0 --offset 0
+python -m single_vcf --debug --vcf_samples 100 --prefix AES_100 --metadata --save_folder /home/paraskevopoulosk/Datasets/ --start_sample 0 --trace_samples 0 --input_h5 /home/paraskevopoulosk/Datasets/RD/chameleon_rd_chunk_1.h5 --ID 0 --offset 0

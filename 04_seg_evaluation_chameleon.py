@@ -13,10 +13,10 @@ from inference_pipeline.debug import loaderGt
 COUNTERMEASURE = "rd"
 
 CHAMELEON_PATH = (
-    f"/local/scratch/paraskevopoulosk/Datasets/"
+    f"/home/paraskevopoulosk/Datasets/"
     f"{COUNTERMEASURE.upper()}/CHAM_IN/"
 )
-OUTPUT_PATH = f"/local/scratch/paraskevopoulosk/Datasets/{COUNTERMEASURE.upper()}/CHAM_OUT_2/"
+OUTPUT_PATH = f"/home/paraskevopoulosk/Datasets/{COUNTERMEASURE.upper()}/CHAM_OUT_2/"
 
 H5_FILE = f"{CHAMELEON_PATH}chameleon_base_chunk_1.h5"
 

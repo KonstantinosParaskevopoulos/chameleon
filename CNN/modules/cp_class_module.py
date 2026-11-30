@@ -160,7 +160,7 @@ class CpClassifier(pl.LightningModule):
         ConfusionMatrixDisplay.from_predictions(target, preds, ax=axis)
 
         # Save the confusion matrix as a PDF
-        output_dir = "/local/scratch/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices"
+        output_dir = "/home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices"
         os.makedirs(output_dir, exist_ok=True)
 
         output_file = os.path.join(

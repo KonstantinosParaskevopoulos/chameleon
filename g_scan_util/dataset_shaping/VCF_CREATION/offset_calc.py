@@ -5,7 +5,7 @@ import numpy as np # type: ignore
 ## This step is needed to center the measurements around 0
 ## Currently only used for the RD part of the chameleon dataset
 
-H5_FILE = "/local/scratch/paraskevopoulosk/Datasets/RD/chameleon_rd_chunk_1.h5"
+H5_FILE = "/home/paraskevopoulosk/Datasets/RD/chameleon_rd_chunk_1.h5"
 CHUNK_SIZE = 1_000_000
 
 means = []

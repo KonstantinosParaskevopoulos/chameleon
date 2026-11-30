@@ -2,7 +2,7 @@ import os
 import re
 COUNTERMEASURE="RD"
 
-directory = f"/local/scratch/paraskevopoulosk/Datasets/{COUNTERMEASURE}/train_{COUNTERMEASURE}"
+directory = f"/home/paraskevopoulosk/Datasets/{COUNTERMEASURE}/train_{COUNTERMEASURE}"
 out_file = "merged.vcf"
 
 # STRICT match: RAND + number + underscore
