@@ -23,7 +23,7 @@ config_folder = f"CNN/configs/chameleon_{countermeasure}/" # /path/to/experiment
 ##################################################
 print("Start: Sliding Window Classification")
 SID = ""
-chameleon_file = f"{chameleon_path}chameleon_base_chunk_1.h5"
+chameleon_file = f"{chameleon_path}chameleon_{countermeasure}_chunk_1.h5"
 output_file = f"{dataset_out_path}output_file.npy"
 
 module = getModule(model_dir, config_folder)

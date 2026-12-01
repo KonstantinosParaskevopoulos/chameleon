@@ -1,0 +1,66 @@
+Start: CNN dataset creation
+Creating dataset: 17186it [03:27, 83.02it/s]
+
+Training dataset:   (10893, 20000)
+Validation dataset: (1361, 20000)
+Testing dataset:    (1361, 20000)
+
+Traces without valid noise: 10377
+Total available noise windows: 6809
+Start: CNN training
+Removing previous experiment: /home/paraskevopoulosk/Datasets/RD/CHAM_OUT_2/ResNet_v1_rd
+Experiment directory: /home/paraskevopoulosk/Datasets/RD/CHAM_OUT_2/ResNet_v1_rd  
+Seed set to 314159
+/home/paraskevopoulosk/conda_envs/chameleon/lib/python3.11/site-packages/lightning_fabric/plugins/environments/slurm.py:204: The `srun` command is available on your system but is not used. HINT: If your int
+ention is to run Lightning on SLURM, prepend your python command with `srun` like so: srun python /home/paraskevopoulosk/chameleon/00_seg_training_cha ...
+GPU available: True (cuda), used: False
+TPU available: False, using: 0 TPU cores
+IPU available: False, using: 0 IPUs
+HPU available: False, using: 0 HPUs
+/home/paraskevopoulosk/conda_envs/chameleon/lib/python3.11/site-packages/pytorch_lightning/trainer/setup.py:187: GPU available but not used. You can set it by doing `Trainer(accelerator='gpu')`.
+`Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per epoch will be used..
+`Trainer(limit_val_batches=1.0)` was configured so 100% of the batches will be used..
+/home/paraskevopoulosk/conda_envs/chameleon/lib/python3.11/site-packages/lightning_fabric/plugins/environments/slurm.py:204: The `srun` command is available on your system but is not used. HINT: If your int
+ention is to run Lightning on SLURM, prepend your python command with `srun` like so: srun python /home/paraskevopoulosk/chameleon/00_seg_training_cha ...
+Loading train set.. in /home/paraskevopoulosk/Datasets/RD/CHAM_OUT_2/train_set.npy
+Number of windows in the train set: 10894
+Loading valid set.. in /home/paraskevopoulosk/Datasets/RD/CHAM_OUT_2/valid_set.npy
+Number of windows in the valid set: 1362
+
+  | Name  | Type                       | Params
+-----------------------------------------------------
+0 | model | ResNetTimeSeriesClassifier | 133 K
+1 | loss  | CrossEntropyLoss           | 0
+-----------------------------------------------------
+133 K     Trainable params
+0         Non-trainable params
+133 K     Total params
+0.534     Total estimated model params size (MB)
+Sanity Checking DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:03<00:00,  0.63it/s]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_0.pdf
+Epoch 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [22:40<00:00,  0.06it/s, v_num=5]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_0.pdf11/11 [00:11<00:00,  0.98it/s]
+Epoch 1: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [22:35<00:00,  0.06it/s, v_num=5]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_1.pdf11/11 [00:11<00:00,  0.96it/s]
+Epoch 2: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [22:18<00:00,  0.06it/s, v_num=5]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_2.pdf11/11 [00:11<00:00,  0.96it/s]
+Epoch 3: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [22:17<00:00,  0.06it/s, v_num=5]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_3.pdf11/11 [00:10<00:00,  1.00it/s]
+Epoch 4: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [22:05<00:00,  0.06it/s, v_num=5]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_4.pdf11/11 [00:11<00:00,  0.95it/s]
+Epoch 5: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [22:33<00:00,  0.06it/s, v_num=5]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_5.pdf11/11 [00:14<00:00,  0.77it/s]
+Epoch 6: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [22:35<00:00,  0.06it/s, v_num=5]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_6.pdf11/11 [00:12<00:00,  0.87it/s]
+Epoch 7: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [22:51<00:00,  0.06it/s, v_num=5]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_7.pdf11/11 [00:14<00:00,  0.74it/s]
+Epoch 8: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [23:03<00:00,  0.06it/s, v_num=5]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_8.pdf11/11 [00:12<00:00,  0.90it/s]
+Epoch 9: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [23:05<00:00,  0.06it/s, v_num=5]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_9.pdf11/11 [00:11<00:00,  0.92it/s]
+Epoch 10: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [22:58<00:00,  0.06it/s, v_num=5]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/valid_confusion_matrix_epoch_10.pdf1/11 [00:15<00:00,  0.69it/s]
+Epoch 10: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 86/86 [23:14<00:00,  0.06it/s, v_num=5]
+Loading test set.. in /home/paraskevopoulosk/Datasets/RD/CHAM_OUT_2/test_set.npy
+Number of windows in the test set: 1362
+Restoring states from the checkpoint path at /home/paraskevopoulosk/Datasets/RD/CHAM_OUT_2/ResNet_v1_rd/checkpoints/epoch=0-step=86-loss=0.4338.ckpt
+Loaded model weights from the checkpoint at /home/paraskevopoulosk/Datasets/RD/CHAM_OUT_2/ResNet_v1_rd/checkpoints/epoch=0-step=86-loss=0.4338.ckpt
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████████| 11/11 [00:13<00:00,  0.81it/s]Saved confusion matrix: /home/paraskevopoulosk/Datasets/BASE/CHAM_OUT/confusion_matrices/test_confusion_matrix_epoch_11.pdf
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████████| 11/11 [00:13<00:00,  0.79it/s]
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+   test/Accuracy_epoch              1.0
+      test/F1_epoch                 1.0
+  test/Precision_epoch              1.0
+    test/Recall_epoch               1.0
+     test/loss_epoch        0.4324526786804199
+─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────

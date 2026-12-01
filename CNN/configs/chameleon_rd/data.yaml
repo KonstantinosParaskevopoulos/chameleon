@@ -1,7 +1,7 @@
 datamodule:
   name: CpClassifierDataModule
   config:
-    dataset_dir:  /home/paraskevopoulosk/Datasets/RD/CHAM_IN
+    dataset_dir:  /home/paraskevopoulosk/Datasets/RD/CHAM_OUT_2
     batch_size: 128
     num_workers: 8
     labels:
