@@ -96,29 +96,34 @@ if __name__ == "__main__":
     )
 
     parser.add_argument(
-        "-i", "--input",
+        "-cm", "--countermeasure",
         type=str,
         default=(
-            "/home/paraskevopoulosk/Datasets/BASE/CHAM_IN/"
-            "chameleon_base_chunk_1.h5"
+            "base"
         ),
-        help="Input transformed HDF5 dataset."
+        help="Choice of countermeasure directory."
     )
 
-    parser.add_argument(
-        "-o", "--output",
-        type=str,
-        default=(
-            "/home/paraskevopoulosk/Datasets/BASE/"
-            "chameleon_base_chunk_1_test.h5"
-        ),
-        help="Output test HDF5 dataset."
-    )
+    # parser.add_argument(
+    #     "-o", "--output",
+    #     type=str,
+    #     default=(
+    #         "/home/paraskevopoulosk/Datasets/BASE/"
+    #         "chameleon_base_chunk_1_test.h5"
+    #     ),
+    #     help="Output test HDF5 dataset."
+    # )
 
     args = parser.parse_args()
 
+    NUM_TRACES=args.num_traces
+    COUNTERMEASURE=args.countermeasure
+
+    INPUT_FILE=f"/home/paraskevopoulosk/Datasets/{COUNTERMEASURE.upper()}/CHAM_IN/chameleon_{COUNTERMEASURE}_chunk_1.h5"
+    OUTPUT_FILE=f"/home/paraskevopoulosk/Dataset/{COUNTERMEASURE.upper()}/chameleon_{COUNTERMEASURE}_chunk_1_oneCO_test_{NUM_TRACES}.h5"
+
     create_test_dataset(
-        args.input,
-        args.output,
-        args.num_traces
+        INPUT_FILE,
+        OUTPUT_FILE,
+        NUM_TRACES
     )
