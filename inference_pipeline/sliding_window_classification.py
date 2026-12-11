@@ -18,24 +18,41 @@ from CNN.build_dataset_chameleon import highpass
 import h5py
 
 
+# def _cutSubWindows(trace, window_size, stride, batch_size):
+#     windows = []
+#     for i in range(trace.shape[0] // stride):
+#         start = i * stride
+#         end = min(window_size + start, trace.shape[0])
+#         # Yield full or partial batches
+#         if len(windows) == batch_size or end == trace.shape[0]:
+#             yield windows
+#             windows = []
+
+#         # Only append non-empty windows
+#         if end > start:
+#             windows.append(trace[start:end])
+
+#     # Yield the final single-trace batch
+#     if windows:
+#         yield windows
+
 def _cutSubWindows(trace, window_size, stride, batch_size):
     windows = []
+
     for i in range(trace.shape[0] // stride):
         start = i * stride
         end = min(window_size + start, trace.shape[0])
-        # Yield full or partial batches
-        if len(windows) == batch_size or end == trace.shape[0]:
-            yield windows
-            windows = []
 
-        # Only append non-empty windows
         if end > start:
             windows.append(trace[start:end])
 
-    # Yield the final single-trace batch
+        if len(windows) == batch_size or end == trace.shape[0]:
+            if windows:
+                yield windows
+            windows = []
+
     if windows:
         yield windows
-
 
 def _classify(trace, module, window_size,
               device, stride, batch_size=2048):
@@ -55,19 +72,38 @@ def _classify(trace, module, window_size,
     return torch.cat(classified_points, dim=0).cpu().data.numpy()
 
 
-def _slidingWindowClassify(module, traces, device, window_size, stride, batch_size=2048):
+# def _slidingWindowClassify(module, traces, device, window_size, stride, batch_size=2048):
 
+#     classified_points = []
+#     for trace in tqdm(traces, colour='green'):
+#         trace = highpass(trace, 0.001)
+#         trace = (trace - np.mean(trace, axis=0)) / np.std(trace, axis=0)
+#         ret = _classify(trace, module, window_size, device, stride, batch_size)
+#         classified_points.append(ret)
+
+#     #classified_points = np.asarray(classified_points) #To return the list directly instead of converting it to a NumPy array
+
+#     return classified_points
+def _slidingWindowClassify(module, traces, device, window_size, stride, batch_size=2048):
     classified_points = []
-    for trace in tqdm(traces, colour='green'):
+    skipped_traces = []
+
+    for idx, trace in enumerate(tqdm(traces, colour='green')):
+        if trace.shape[0] < window_size:
+            classified_points.append(np.empty((0, 3)))
+            skipped_traces.append(idx)
+            continue
+
         trace = highpass(trace, 0.001)
         trace = (trace - np.mean(trace, axis=0)) / np.std(trace, axis=0)
+
         ret = _classify(trace, module, window_size, device, stride, batch_size)
         classified_points.append(ret)
 
-    #classified_points = np.asarray(classified_points) #To return the list directly instead of converting it to a NumPy array
+    print(f"Skipped {len(skipped_traces)} traces shorter than window_size.")
+    print(f"Skipped trace indices: {skipped_traces}")
 
     return classified_points
-
 
 # def getModule(SID: str,
 #               neptune_config: str = 'CNN/configs/common/neptune_configs.yaml') -> torch.nn.Module:
