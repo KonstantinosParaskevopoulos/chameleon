@@ -43,16 +43,19 @@ def _cutSubWindows(trace, window_size, stride, batch_size):
         start = i * stride
         end = min(window_size + start, trace.shape[0])
 
-        if end > start:
-            windows.append(trace[start:end])
+        # Discard incomplete windows
+        if end - start < window_size:
+            continue
 
-        if len(windows) == batch_size or end == trace.shape[0]:
-            if windows:
-                yield windows
+        windows.append(trace[start:end])
+
+        if len(windows) == batch_size:
+            yield windows
             windows = []
 
     if windows:
         yield windows
+
 
 def _classify(trace, module, window_size,
               device, stride, batch_size=2048):
