@@ -18,7 +18,7 @@ CHAMELEON_PATH = (
 )
 OUTPUT_PATH = f"/home/paraskevopoulosk/Datasets/{COUNTERMEASURE.upper()}/CHAM_OUT_2/"
 
-H5_FILE = f"{CHAMELEON_PATH}chameleon_base_chunk_1.h5"
+H5_FILE = f"{CHAMELEON_PATH}chameleon_{COUNTERMEASURE}_chunk_1.h5"
 
 SEGMENTATION_DIR = f"{OUTPUT_PATH}segmentation_results"
 
