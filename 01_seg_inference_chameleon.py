@@ -82,6 +82,11 @@ major_filter_size = 150
 CPs = []
 
 for classification, gt, gt_e in tqdm(zip(classifications, gts_starts, gts_ends), total=len(classifications)):
+    #CPs.append(segment(classification, major_filter_size, stride, init_min_distance))
+    if len(classification) == 0:
+        CPs.append({'starts': [], 'ends': []})
+        continue
+
     CPs.append(segment(classification, major_filter_size, stride, init_min_distance))
 
 ##################################################################################
